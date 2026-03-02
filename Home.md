@@ -65,4 +65,3 @@ dotcop activate @user/pkgname:1.0.0
 ```
 
 ## [Roadmap](https://github.com/users/Aron22563/projects/3)
-The Roadmap section covers the current efforts in the implementation and future plans of the applications. This might also cover states of feature branches and reference parts of the Architecture. 
