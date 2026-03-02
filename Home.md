@@ -64,8 +64,5 @@ Example:
 dotcop activate @user/pkgname:1.0.0
 ```
 
-## [Architecture](https://github.com/Aron22563/dotcop/wiki/Architecture)
-The architecture section covers the existing functionality and design choices taken along the way.
-
 ## [Roadmap](https://github.com/Aron22563/dotcop/wiki/Roadmap)
 The Roadmap section covers the current efforts in the implementation and future plans of the applications. This might also cover states of feature branches and reference parts of the Architecture. 
