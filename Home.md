@@ -54,7 +54,15 @@ Example:
 echo "alias ll='ls -la'" > files/.bashrc
 ``` 
 ## Activating your configuration files
-`dotcop activate @user/pkgname:version`. Example: `dotcop activate @user/pkgname:1.0.0`
+1. Use the `activate` command with the package name to activate. This symlinks all files specified in the package `metadata.yaml` from source to destination.
+Example: 
+```bash 
+dotcop activate @user/pkgname:version
+```
+Example: 
+```bash 
+dotcop activate @user/pkgname:1.0.0
+```
 
 ## [Architecture](https://github.com/Aron22563/dotcop/wiki/Architecture)
 The architecture section covers the existing functionality and design choices taken along the way.
