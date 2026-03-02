@@ -54,10 +54,8 @@ Example:
 echo "alias ll='ls -la'" > files/.bashrc
 ``` 
 ## Activating your configuration files
-Package states can be checked using 
-```bash
-dotcop status
-```
+`dotcop activate @user/pkgname:version`. Example: `dotcop activate @user/pkgname:1.0.0`
+
 ## [Architecture](https://github.com/Aron22563/dotcop/wiki/Architecture)
 The architecture section covers the existing functionality and design choices taken along the way.
 
