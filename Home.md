@@ -23,7 +23,7 @@ touch metadata.yaml
 mkdir files
 ```
 3. Create your metadata file 
-- Add a yaml directive specifying `name` of the package, `user` that created it with a prefixed `@` and `version`. These have to match the parent foldername. _Note the `---` beginning of a yaml document must be used_
+- Add a yaml directive specifying `name` of the package, `user` that created it with a prefixed `@` and `version`. These have to match the parent foldername. _Note the `---` beginning of a yaml document must be used_.
 Example: 
 ```yaml
 ---
