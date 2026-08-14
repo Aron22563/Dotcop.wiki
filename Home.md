@@ -54,7 +54,7 @@ Example:
 echo "alias ll='ls -la'" > files/.bashrc
 ``` 
 ## Activating your configuration files
-1. Use the `activate` command with the package name to activate. This symlinks all files specified in the package `metadata.yaml` from source to destination. Activation fails if the destination file already exists. (This is adressed in [Issue](PLACEHOLDER_URL))
+1. Use the `activate` command with the package name to activate. This symlinks all files specified in the package `metadata.yaml` from source to destination. Activation fails if the destination file already exists.
 Example: 
 ```bash 
 dotcop activate @user/pkgname:version
