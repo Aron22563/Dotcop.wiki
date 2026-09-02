@@ -10,7 +10,7 @@ Dotcop is a Linux configuration file management system written in Python.
 1. The **package database** contains a metadata collection that holds information about installed packages. All packages must have an entry here, otherwise they are not managed by dotcop. This is a single source of truth and should not be touched manually as that risks breaking package installations.
 
 ## Creating your configuration files
-1. Create a package folder at [`package_path`](PLACEHOLDER_URL) named `user__pkgname__version`. This convention is enforced, packages not matching this schema will fail to get managed by dotcop. Reason: Multiple users can create configurations for the same pkgname while guaranteeing uniqueness.
+1. Create a package folder at [`package_path`](https://github.com/Aron22563/dotcop/blob/main/conf/dotcop.yaml#L3) named `user__pkgname__version`. This convention is enforced, packages not matching this schema will fail to get managed by dotcop. Reason: Multiple users can create configurations for the same pkgname while guaranteeing uniqueness.
 Example: 
 ```bash 
 mkdir ~/.local/share/dotcop/packages/user__pkgname__1.0.0
